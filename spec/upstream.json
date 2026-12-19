@@ -8,5 +8,6 @@
   "sha256": "fd18f9506af15aa82d67c8b6eb882f7c441750edd777e0e4a1ae79c0e45e48ae",
   "spec_version": "2.18",
   "title": "OpenStack Image API",
-  "openstack_release": "2026.2"
+  "openstack_release": "2026.2",
+  "openstack_service_version": "33.0.0"
 }
